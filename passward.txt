@@ -1,0 +1,7 @@
+5O3Gw38raZ9NcBVb
+
+abhishek2428cseaiml_db_user
+
+
+
+mongodb+srv://<db_username>:<db_password>@cluster0.r1vlamw.mongodb.net/?appName=Cluster0
